@@ -20,6 +20,6 @@
   "dependencies": {
     "csv-parse": "^4.4.7",
     "glob": "^7.1.4",
-    "js-yaml": "^3.13.1"
+    "js-yaml": "^4.1.1"
   }
 }
